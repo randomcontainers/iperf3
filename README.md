@@ -171,7 +171,7 @@ ESnet publishes a SHA-256 checksum with each release but no signature. Before co
 
 ## Updates
 
-The project checks the releases of [esnet/iperf](https://github.com/esnet/iperf/releases) every 15 minutes and follows the 3.x series. A release is picked up once it is 24 hours old. Its tarball is checked against the `.sha256` file ESnet publishes on downloads.es.net and the digest GitHub recorded for it, the new version and the tarball's SHA-256 are committed to `package.yml`, and the images are rebuilt. Only the newest release is built; tags of older versions stay as they were last built.
+The project checks the releases of [esnet/iperf](https://github.com/esnet/iperf/releases) several times a day and follows the 3.x series. A release is picked up once it is 24 hours old. Its tarball is checked against the `.sha256` file ESnet publishes on downloads.es.net and the digest GitHub recorded for it, the new version and the tarball's SHA-256 are committed to `package.yml`, and the images are rebuilt. Only the newest release is built; tags of older versions stay as they were last built.
 
 The images of the current version are also rebuilt when the Ubuntu or Alpine base image changes and at least every 7 days, so distro security fixes reach the current tags.
 
